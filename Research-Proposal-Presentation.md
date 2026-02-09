@@ -1,1 +1,1 @@
-(https://docs.google.com/presentation/d/1k6_oK7tmm1YjDs3t0kt3zU_pUVrOcRfJ/edit?usp=drive_link&ouid=107236278704492691137&rtpof=true&sd=true)
+[![Explore Details](https://img.shields.io/badge/Explore-Details-blue?style=for-the-badge)](https://drive.google.com/file/d/12RmuCNuNBzZlTaJ64J0qv05N8WOaAHY1/view?usp=drive_link)
